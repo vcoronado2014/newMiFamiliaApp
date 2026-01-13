@@ -1,0 +1,29 @@
+// For information on how to create your own theme, please refer to:
+// https://ionicframework.com/docs/theming/
+$font-path: "../assets/fonts";
+$toolbar-background: transparent;
+$loading-md-text-color:black;
+$loading-md-box-shadow:0 16px 80px;
+$loading-md-max-width:100%;
+$loading-md-max-height:100%;
+
+// The app direction is used to include
+// rtl styles in your app. For more info, please see:
+// http://ionicframework.com/docs/theming/rtl-support/
+$app-direction: ltr;
+
+
+$colors: (
+  primary:    #673AB7,
+  secondary:  #32db64,
+  danger:     #f53d3d,
+  light:      #f4f4f4,
+  dark:       #222,
+  home: 	  #0088c1,
+  eventos:    #00acc1,
+  antecedentes: #00BCD4,
+  boton:      #a8ff00,
+  transparent: rgba(0,0,0,0.5),
+  blanco:     #FFFFFF,
+  rosa:       #FF4081, 			
+);
